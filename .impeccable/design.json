@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-28T08:49:15+07:00",
+  "title": "Design System: Jurnal Trading",
+  "extensions": {
+    "colorMeta": {
+      "button": {
+        "role": "primary",
+        "displayName": "Jingga tombol",
+        "canonical": "#ff9147",
+        "tonalRamp": [
+          "oklch(15% 0.020 53)",
+          "oklch(26% 0.060 53)",
+          "oklch(38% 0.100 53)",
+          "oklch(49% 0.140 53)",
+          "oklch(61% 0.150 53)",
+          "oklch(72% 0.120 53)",
+          "oklch(84% 0.070 53)",
+          "oklch(95% 0.020 53)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Jingga fokus",
+        "canonical": "#ff9755",
+        "tonalRamp": [
+          "oklch(15% 0.020 54)",
+          "oklch(26% 0.060 54)",
+          "oklch(38% 0.100 54)",
+          "oklch(49% 0.140 54)",
+          "oklch(61% 0.150 54)",
+          "oklch(72% 0.120 54)",
+          "oklch(84% 0.070 54)",
+          "oklch(95% 0.020 54)"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Grafit",
+        "canonical": "#0e0f12",
+        "tonalRamp": [
+          "oklch(15% 0.002 267)",
+          "oklch(26% 0.006 267)",
+          "oklch(38% 0.010 267)",
+          "oklch(49% 0.014 267)",
+          "oklch(61% 0.015 267)",
+          "oklch(72% 0.012 267)",
+          "oklch(84% 0.007 267)",
+          "oklch(95% 0.002 267)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Batu tulis",
+        "canonical": "#191b20",
+        "tonalRamp": [
+          "oklch(15% 0.002 267)",
+          "oklch(26% 0.006 267)",
+          "oklch(38% 0.010 267)",
+          "oklch(49% 0.014 267)",
+          "oklch(61% 0.015 267)",
+          "oklch(72% 0.012 267)",
+          "oklch(84% 0.007 267)",
+          "oklch(95% 0.002 267)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Putih lembut",
+        "canonical": "#f5f6f8",
+        "tonalRamp": [
+          "oklch(15% 0.002 267)",
+          "oklch(26% 0.006 267)",
+          "oklch(38% 0.010 267)",
+          "oklch(49% 0.014 267)",
+          "oklch(61% 0.015 267)",
+          "oklch(72% 0.012 267)",
+          "oklch(84% 0.007 267)",
+          "oklch(95% 0.002 267)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Abu sekunder",
+        "canonical": "#a6abb6",
+        "tonalRamp": [
+          "oklch(15% 0.002 267)",
+          "oklch(26% 0.006 267)",
+          "oklch(38% 0.010 267)",
+          "oklch(49% 0.014 267)",
+          "oklch(61% 0.015 267)",
+          "oklch(72% 0.012 267)",
+          "oklch(84% 0.007 267)",
+          "oklch(95% 0.002 267)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Tinta tombol",
+        "canonical": "#211305",
+        "tonalRamp": [
+          "oklch(15% 0.002 62)",
+          "oklch(26% 0.006 62)",
+          "oklch(38% 0.010 62)",
+          "oklch(49% 0.014 62)",
+          "oklch(61% 0.015 62)",
+          "oklch(72% 0.012 62)",
+          "oklch(84% 0.007 62)",
+          "oklch(95% 0.002 62)"
+        ]
+      },
+      "green": {
+        "role": "semantic",
+        "displayName": "Profit",
+        "canonical": "#54d9a0",
+        "tonalRamp": [
+          "oklch(15% 0.020 160)",
+          "oklch(26% 0.060 160)",
+          "oklch(38% 0.100 160)",
+          "oklch(49% 0.140 160)",
+          "oklch(61% 0.150 160)",
+          "oklch(72% 0.120 160)",
+          "oklch(84% 0.070 160)",
+          "oklch(95% 0.020 160)"
+        ]
+      },
+      "red": {
+        "role": "semantic",
+        "displayName": "Loss",
+        "canonical": "#ff7985",
+        "tonalRamp": [
+          "oklch(15% 0.020 16)",
+          "oklch(26% 0.060 16)",
+          "oklch(38% 0.100 16)",
+          "oklch(49% 0.140 16)",
+          "oklch(61% 0.150 16)",
+          "oklch(72% 0.120 16)",
+          "oklch(84% 0.070 16)",
+          "oklch(95% 0.020 16)"
+        ]
+      },
+      "yellow": {
+        "role": "semantic",
+        "displayName": "Open",
+        "canonical": "#f5c653",
+        "tonalRamp": [
+          "oklch(15% 0.020 85)",
+          "oklch(26% 0.060 85)",
+          "oklch(38% 0.100 85)",
+          "oklch(49% 0.140 85)",
+          "oklch(61% 0.150 85)",
+          "oklch(72% 0.120 85)",
+          "oklch(84% 0.070 85)",
+          "oklch(95% 0.020 85)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "metric": {
+        "displayName": "Nilai",
+        "purpose": "Ringkasan"
+      },
+      "body": {
+        "displayName": "Teks",
+        "purpose": "Teks antarmuka"
+      }
+    },
+    "shadows": [
+      {
+        "name": "dialog",
+        "value": "0 18px 56px #0004",
+        "purpose": "Dialog"
+      }
+    ],
+    "motion": [
+      {
+        "name": "enter",
+        "value": "180ms ease-out",
+        "purpose": "Dialog"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "max-400",
+        "value": "400px"
+      },
+      {
+        "name": "max-700",
+        "value": "700px"
+      },
+      {
+        "name": "max-900",
+        "value": "900px"
+      },
+      {
+        "name": "max-1050",
+        "value": "1050px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Simpan",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "html": "<button class=\"ds-primary\">Simpan</button>",
+      "description": "Simpan",
+      "css": ".ds-primary{font:14px Geist,sans-serif;color:#f5f6f8;background:#191b20;border:1px solid #2b2e35;font-weight:530;min-height:40px;padding:0 15px;border-radius:8px;cursor:pointer;background:#ff9147;color:#211305;font-weight:630;border-color:transparent}.ds-primary:hover{background:#ffac70}.ds-primary:focus-visible{outline:3px solid #ff9755;outline-offset:2px}.ds-primary:active{filter:brightness(.88)}"
+    },
+    {
+      "name": "Hari ini",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "html": "<button class=\"ds-today\">Hari ini</button>",
+      "description": "Hari ini",
+      "css": ".ds-today{font:14px Geist,sans-serif;color:#f5f6f8;background:#191b20;border:1px solid #2b2e35;font-weight:530;min-height:40px;padding:0 15px;border-radius:8px;cursor:pointer;}.ds-today:hover{background:#25282f}.ds-today:focus-visible{outline:3px solid #ff9755;outline-offset:2px}.ds-today:active{filter:brightness(.88)}"
+    },
+    {
+      "name": "Simbol",
+      "kind": "input",
+      "refersTo": "input",
+      "html": "<input class=\"ds-symbol\" aria-label=\"Simbol\">",
+      "description": "Simbol",
+      "css": ".ds-symbol{font:14px Geist,sans-serif;color:#f5f6f8;background:#191b20;border:1px solid #2b2e35;background:#0e0f12;padding:9px 11px;border:1px solid #a6abb6;border-radius:8px;min-height:44px;box-sizing:border-box}.ds-symbol:hover{border-color:#a6abb6}.ds-symbol:focus-visible{outline:3px solid #ff9755;outline-offset:2px}.ds-symbol:active{filter:brightness(.88)}"
+    },
+    {
+      "name": "Saldo sekarang",
+      "kind": "card",
+      "refersTo": "summary",
+      "html": "<article class=\"ds-summary\">Saldo sekarang<strong>–</strong></article>",
+      "description": "Saldo sekarang",
+      "css": ".ds-summary{font:14px Geist,sans-serif;color:#f5f6f8;background:#191b20;border:1px solid #2b2e35;border-radius:14px;padding:20px 22px;color:#a6abb6}.ds-summary strong{display:block;font-size:27.3px;font-weight:600;color:#f5f6f8;margin:13px 0 7px}"
+    },
+    {
+      "name": "Tanggal",
+      "kind": "custom",
+      "refersTo": "date",
+      "html": "<button class=\"ds-day\">1</button>",
+      "description": "Tanggal",
+      "css": ".ds-day{font:14px Geist,sans-serif;color:#f5f6f8;background:#191b20;border:1px solid #2b2e35;width:100%;min-height:72px;display:flex;padding:9px 13px;border-radius:10px;cursor:pointer}.ds-day:hover{border-color:#ff9755}.ds-day:focus-visible{outline:3px solid #ff9755;outline-offset:2px}.ds-day:active{filter:brightness(.88)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Kalender meja",
+    "overview": "Setiap tanggal memiliki ruang tetap untuk hasil trading. Ringkasan di atasnya membantu pemilik akun membaca satu bulan sebelum memilih hari yang ingin diperiksa.\n\nWarna grafit menjaga latar tetap tenang. Jingga menandai tindakan utama dan hari ini. Angka tabular memudahkan perbandingan nominal.",
+    "keyCharacteristics": [
+      "Tujuh kolom dari Senin sampai Minggu.",
+      "Status disertai teks atau angka."
+    ],
+    "rules": [],
+    "dos": [
+      "Do pertahankan tujuh kolom pada layar kecil.",
+      "Do gunakan garis fokus 3px dengan jarak 2px."
+    ],
+    "donts": [
+      "Don’t isi tanggal kosong dengan nilai contoh.",
+      "Don’t gunakan jingga sebagai tanda profit."
+    ]
+  }
+}

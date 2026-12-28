@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jurnal Trading</title>
+<link rel="icon" href="/icons/chart-candlestick.svg">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<header><div class="wrap row">
+  <h1><i class="brand" data-icon="chart-candlestick"></i>Jurnal Trading</h1>
+  <button id="theme" class="plain square" aria-label="Tema terang"></button>
+  <span class="divider"></span>
+  <button id="account" class="plain" title="Pengaturan akun" disabled><i data-icon="user-round"></i><span>Akun pribadi</span><i data-icon="chevron-down"></i></button>
+</div></header>
+<main class="wrap">
+  <p id="loading" role="status">Memuat jurnal…</p>
+  <div id="dashboard" hidden>
+    <section id="summary" aria-label="Ringkasan"></section>
+    <div class="toolbar row">
+      <div class="period row">
+        <h2 id="month" aria-live="polite"></h2>
+        <button class="square" id="prev" aria-label="Bulan sebelumnya"><i data-icon="chevron-left"></i></button>
+        <button class="square" id="next" aria-label="Bulan berikutnya"><i data-icon="chevron-right"></i></button>
+        <button id="today">Hari ini</button>
+      </div>
+      <div class="actions row">
+        <div class="views row">
+          <button class="square" id="calendar" aria-label="Kalender" title="Kalender"><i data-icon="calendar-days"></i></button>
+          <button class="square" id="list" aria-label="Daftar posisi" title="Daftar posisi"><i data-icon="list"></i></button>
+        </div>
+        <button class="primary" id="add"><i data-icon="plus"></i>Tambah posisi</button>
+      </div>
+    </div>
+    <section id="content" aria-labelledby="month"></section>
+  </div>
+</main>
+<dialog id="panel" aria-labelledby="panelTitle"></dialog>
+<dialog id="confirm" aria-labelledby="question"><h2 id="question"></h2><p></p><div class="row"><button id="cancel">Batal</button><button class="danger" id="yes"></button></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>

@@ -1,0 +1,2 @@
+# Jurnal Trading
+Aplikasi web pribadi berbahasa Indonesia untuk mengevaluasi posisi dari kalender bulanan. Pemilik akun mencatat posisi sepanjang hari lalu meninjau hasil dan evaluasi di komputer atau layar kecil. SQLite lokal menyimpan catatan satu akun. Tanpa data contoh, sinkronisasi broker, atau layanan eksternal. Rujukan visual dari pengguna adalah LuxAlgo Trade Journal. Angka harus bisa ditelusuri ke data posisi. Warna selalu disertai angka atau teks.
