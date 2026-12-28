@@ -1,6 +1,42 @@
 # Jurnal Trading
 
+Web app jurnal trading pribadi untuk mencatat posisi, memantau performa harian dan bulanan, serta mengevaluasi keputusan trading dalam satu dashboard. Dirancang untuk penggunaan lokal dengan antarmuka berbahasa Indonesia dan penyimpanan permanen di SQLite.
+
+**Python · JavaScript · HTML · CSS · SQLite**
+
+![Dashboard kalender bulanan Jurnal Trading dalam tema gelap](assets/dashboard.png)
+
+*Tampilan awal aplikasi sebelum modal dan posisi diisi.*
+
+## Fitur utama
+
+| Fitur | Fungsi |
+| --- | --- |
+| Kalender P/L | Ringkasan harian dalam rupiah, persentase, jumlah posisi, dan intensitas warna berdasarkan hasil trading. |
+| Ringkasan bulanan | Saldo, net P/L, win rate, jumlah posisi, TP, SL, dan manual close. |
+| Manajemen posisi | Pencatatan BUY/SELL, lot, entry, exit, SL, TP, waktu, tiket, dan perubahan status posisi. |
+| Evaluasi trading | Catatan alasan entry, kesalahan, evaluasi posisi, dan evaluasi harian. |
+| Manajemen saldo | Modal awal, saldo awal otomatis, dan penyesuaian saldo saat akun di-reset. |
+| Penyimpanan lokal | SQLite dengan ekspor JSON dan dukungan pencadangan file database. |
+| Antarmuka | Kalender dan daftar posisi, tema terang dan gelap, serta layout responsif. |
+
+## Arsitektur
+
+Frontend HTML, CSS, dan JavaScript berkomunikasi dengan API JSON pada server Python lokal. Server menangani validasi, perubahan posisi, dan penyimpanan SQLite. Perhitungan saldo serta statistik berbasis hasil posisi tercatat dilakukan di frontend.
+
+## Menjalankan aplikasi
+
+**Prasyarat:** Python 3.10 atau lebih baru.
+
+```bash
+git clone https://github.com/miftahnurul/webapp-jurnal-trading.git
+cd webapp-jurnal-trading
+python server.py
+```
+
 Klik dua kali **Jurnal Trading.cmd** di Windows atau jalankan `python server.py` dengan Python 3.10+. Buka [jurnal lokal](http://127.0.0.1:8765/). Jika peluncur membuka terminal server baru, biarkan terminal tersebut berjalan selama mencatat posisi. Aplikasi hanya mendengarkan koneksi dari komputer ini. Aset web tersedia di folder public. Tidak perlu menjalankan npm untuk memakai jurnal.
+
+## Cara menggunakan
 
 Pilih **Atur modal awal** untuk mengisi akun. Klik tanggal untuk mencatat evaluasi atau menambah posisi. Klik posisi untuk meninjau detail, menutup, mengubah, atau menghapusnya. Isi P/L bersih dalam rupiah bulat saat posisi ditutup, dengan tanda negatif untuk rugi. Nominal berasal dari catatan broker yang Anda masukkan sendiri.
 
